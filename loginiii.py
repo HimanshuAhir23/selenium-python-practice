@@ -13,7 +13,6 @@ login_url = "https://medicaps.pod.ai/?next=aHR0cHM6Ly9tZWRpY2Fwcy5wb2QuYWkvZC9ra
 
 try:
     driver.get(login_url)
-
     wait = WebDriverWait(driver, 15)
 
     email_field = wait.until(
